@@ -1,0 +1,144 @@
+/* GLOBAL STYLES */
+
+/* Modern animated gradient background */
+body {
+    background: linear-gradient(135deg, #e9ebf2, #dfe1e8);
+    font-family: "Inter", Arial, sans-serif; /* modern Google font */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+
+    /* subtle animation */
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 1100px;  /* 3 cards per row */
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* PAGE TITLE */
+
+h1 {
+    margin-bottom: 5px;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #1a1d29; /* dark, clean navy */
+}
+
+.subtitle {
+    margin-top: 0;
+    font-size: 15px;
+    color: #6c7280;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Accent underline bar under title */
+.title-bar {
+    width: 60px;
+    height: 4px;
+    background: #0077ff;   /* clean NFL blue accent */
+    margin: 8px auto 20px auto;
+    border-radius: 4px;
+}
+
+/* CARD STYLES */
+
+.game-card {
+    background: white;
+    border-radius: 12px;
+    padding: 12px 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+/* Smooth hover lift for desktop */
+.game-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+}
+
+/* TEAM ROW */
+
+.team {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0;
+}
+
+.team-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.team-logo {
+    width: 32px;
+    height: 32px;
+}
+
+/*  STATUS BADGES  */
+
+.status {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.status-live {
+    background: #ff3b30;
+    color: white;
+}
+
+.status-final {
+    background: #444;
+    color: white;
+}
+
+.status-scheduled {
+    background: #ddd;
+    color: #333;
+}
+
+/* GRID LAYOUT */
+
+/* Desktop: 3 cards per row */
+#games {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 30px;
+}
+
+/* Laptop / Tablet: 2 cards per row */
+@media (max-width: 1000px) {
+    #games {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile: 1 card per row */
+@media (max-width: 600px) {
+    #games {
+        grid-template-columns: 1fr;
+    }
+}

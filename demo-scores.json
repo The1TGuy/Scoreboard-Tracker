@@ -1,0 +1,116 @@
+{
+  "games": [
+    {
+      "status": "FINAL",
+      "homeTeam": "Buffalo Bills",
+      "awayTeam": "Miami Dolphins",
+      "homeScore": 27,
+      "awayScore": 20
+    },
+    {
+      "status": "LIVE",
+      "homeTeam": "New York Jets",
+      "awayTeam": "New England Patriots",
+      "homeScore": 14,
+      "awayScore": 17
+    },
+    {
+      "status": "SCHEDULED",
+      "homeTeam": "Kansas City Chiefs",
+      "awayTeam": "Denver Broncos",
+      "homeScore": "–",
+      "awayScore": "–"
+    },
+    {
+      "status": "SCHEDULED",
+      "homeTeam": "Las Vegas Raiders",
+      "awayTeam": "Los Angeles Chargers",
+      "homeScore": "–",
+      "awayScore": "–"
+    },
+    {
+      "status": "FINAL",
+      "homeTeam": "Baltimore Ravens",
+      "awayTeam": "Cleveland Browns",
+      "homeScore": 31,
+      "awayScore": 10
+    },
+    {
+      "status": "FINAL",
+      "homeTeam": "Cincinnati Bengals",
+      "awayTeam": "Pittsburgh Steelers",
+      "homeScore": 20,
+      "awayScore": 23
+    },
+    {
+      "status": "SCHEDULED",
+      "homeTeam": "Houston Texans",
+      "awayTeam": "Tennessee Titans",
+      "homeScore": "–",
+      "awayScore": "–"
+    },
+    {
+      "status": "SCHEDULED",
+      "homeTeam": "Indianapolis Colts",
+      "awayTeam": "Jacksonville Jaguars",
+      "homeScore": "–",
+      "awayScore": "–"
+    },
+    {
+      "status": "FINAL",
+      "homeTeam": "Dallas Cowboys",
+      "awayTeam": "Philadelphia Eagles",
+      "homeScore": 14,
+      "awayScore": 28
+    },
+    {
+      "status": "SCHEDULED",
+      "homeTeam": "New York Giants",
+      "awayTeam": "Washington Commanders",
+      "homeScore": "–",
+      "awayScore": "–"
+    },
+    {
+      "status": "LIVE",
+      "homeTeam": "Green Bay Packers",
+      "awayTeam": "Chicago Bears",
+      "homeScore": 17,
+      "awayScore": 10
+    },
+    {
+      "status": "FINAL",
+      "homeTeam": "Minnesota Vikings",
+      "awayTeam": "Detroit Lions",
+      "homeScore": 30,
+      "awayScore": 27
+    },
+    {
+      "status": "SCHEDULED",
+      "homeTeam": "San Francisco 49ers",
+      "awayTeam": "Seattle Seahawks",
+      "homeScore": "–",
+      "awayScore": "–"
+    },
+    {
+      "status": "FINAL",
+      "homeTeam": "Los Angeles Rams",
+      "awayTeam": "Arizona Cardinals",
+      "homeScore": 20,
+      "awayScore": 13
+    },
+    {
+      "status": "LIVE",
+      "homeTeam": "Atlanta Falcons",
+      "awayTeam": "Carolina Panthers",
+      "homeScore": 10,
+      "awayScore": 7
+    },
+    {
+      "status": "SCHEDULED",
+      "homeTeam": "New Orleans Saints",
+      "awayTeam": "Tampa Bay Buccaneers",
+      "homeScore": "–",
+      "awayScore": "–"
+    }
+  ]
+}
